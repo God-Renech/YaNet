@@ -14,6 +14,13 @@ const directRules = [
   'DOMAIN-SUFFIX,steampy.com,DIRECT',
   'DOMAIN,media.st.dl.eccdnx.com,DIRECT',
   'DOMAIN-SUFFIX,st.dl.eccdnx.com,DIRECT',
+    // Windows Win+H 语音输入
+  'PROCESS-NAME,SpeechRuntime.exe,DIRECT',
+  'DOMAIN,websockets.platform.cn.bing.com,DIRECT',
+  'DOMAIN,websockets.platform.bing.com,DIRECT',
+  'DOMAIN,settings-win.data.microsoft.com,DIRECT',
+  'DOMAIN-SUFFIX,speech.microsoft.com,DIRECT',
+  'DOMAIN-SUFFIX,speech.platform.bing.com,DIRECT',
 ]
 
 const adobeBlockRules = [
